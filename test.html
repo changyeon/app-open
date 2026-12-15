@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>앱 링크 시험</title>
+<style>body{margin:0;padding:16px;background:#121215;color:#ececf0;font:16px/1.5 -apple-system,"Noto Sans KR",sans-serif}
+h2{font-size:18px;margin:22px 0 8px}a{display:block;margin:8px 0;padding:14px;border-radius:10px;background:#1f1f24;color:#ececf0;text-decoration:none;border:1px solid #2c2c33}
+b{color:#7aa7ff;margin-right:8px}</style></head><body>
+<h1 style="font-size:22px">앱 링크 시험</h1><p>하나씩 눌러 보고 앱이 열린 번호를 알려 주세요.</p>
+<h2>리디</h2>
+<a href="ridi://showCloud"><b>R1</b>ridi://showCloud</a>
+<a href="intent://showCloud#Intent;scheme=ridi;package=com.initialcoms.ridi;end"><b>R2</b>intent + scheme ridi</a>
+<a href="intent://showCloud#Intent;scheme=ridi;end"><b>R3</b>intent, 패키지 없이</a>
+<a href="intent:#Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;package=com.initialcoms.ridi;end"><b>R4</b>앱 실행만 (MAIN)</a>
+<a href="intent://ridibooks.com/books/1019008200#Intent;scheme=https;package=com.initialcoms.ridi;end"><b>R5</b>https 주소를 리디 앱으로</a>
+<h2>시리즈</h2>
+<a href="naverbooks://titleEnd?contentId=401531"><b>S1</b>naverbooks://titleEnd</a>
+<a href="intent://titleEnd?contentId=401531#Intent;scheme=naverbooks;package=com.nhn.android.nbooks;end"><b>S2</b>intent + scheme naverbooks</a>
+<a href="intent://titleEnd?contentId=401531#Intent;scheme=naverbooks;end"><b>S3</b>intent, 패키지 없이</a>
+<a href="intent:#Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;package=com.nhn.android.nbooks;end"><b>S4</b>앱 실행만 (MAIN)</a>
+<h2>비교용</h2>
+<a href="intent:#Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;package=com.netflix.mediaclient;end"><b>N1</b>넷플릭스 앱 실행만 (MAIN)</a>
+</body></html>
