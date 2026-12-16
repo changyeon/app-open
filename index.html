@@ -13,9 +13,9 @@ a.web{background:none;color:#9a9aa3;border:1px solid #2c2c33}
 {
 // Relay for Android app links. Usage: .../app-open/#<encodeURIComponent(intent URL)>
 // The target sits in the hash, so it never reaches the server. Only intents for the apps below run.
-const ALLOWED = ['com.initialcoms.ridi', 'com.nhn.android.nbooks'];
+const ALLOWED = ['ridi', 'naverbooks'];
 const t = decodeURIComponent(location.hash.slice(1));
-const pkg = (t.match(/;package=([\w.]+);/) || [])[1];
+const pkg = (t.match(/#Intent;scheme=(\w+);/) || [])[1];
 const msg = document.getElementById('msg'), app = document.getElementById('app'), web = document.getElementById('web');
 if (!t.startsWith('intent://') || !ALLOWED.includes(pkg)) {
   msg.textContent = '열 수 없는 주소예요'; app.hidden = true;
